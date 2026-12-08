@@ -1,43 +1,58 @@
-# Nebrix Studio
+# Nebrix Studio — Website
 
-A next-generation game creation engine and platform built with modern web technologies.
+The website for **Nebrix Studio**, a platform for building and playing 3D games in the browser. Worlds are made of
+simple 3D parts and scripted in Lua. The site introduces the engine, hosts its scripting docs and shows the roadmap.
 
-## Features
+**Live:** https://nebrix-website.vercel.app
 
-- **3D Game Engine**: Powered by Three.js and React Three Fiber
-- **Modern Stack**: React, TypeScript, Tailwind CSS
-- **Component Library**: Built with Radix UI and shadcn/ui
-- **Development Tools**: Vite, ESLint, Vitest for testing
+Built by [Aryan Jayanth](https://github.com/Aryanjayanth).
 
-## Getting Started
+## Pages
 
-### Prerequisites
-- Node.js 18+ 
-- npm or bun
+| Page | What's on it |
+|---|---|
+| **Home** (`/`) | Interactive 3D hero made of floating parts you can play with, engine showcase, stats, community and open-source links |
+| **Docs** (`/docs`) | Getting started, quick start, and the scripting reference for data types like `Vector3`, `Vector2` and `Color3` |
+| **Roadmap** (`/roadmap`) | What's completed, in progress and planned: Lua scripting, 3D parts, physics, GUI, script editor, lighting, multiplayer, publishing, asset marketplace, materials, sound |
 
-### Installation
+## Tech stack
 
-```bash
-# Install dependencies
+- React 18, TypeScript, [Vite](https://vite.dev), React Router
+- [Three.js](https://threejs.org) with [React Three Fiber](https://r3f.docs.pmnd.rs) and Drei for the 3D scenes
+- Tailwind CSS and [shadcn/ui](https://ui.shadcn.com) (Radix UI)
+- Vitest and Testing Library
+- Deployed on [Vercel](https://vercel.com)
+
+## Run it locally
+
+You need Node.js 18 or newer.
+
+```sh
 npm install
-
-# Start development server
 npm run dev
-
-# Build for production
-npm run build
 ```
 
-## Project Structure
+Open http://localhost:8080. No environment variables are needed.
 
-- `src/` - Source code
-- `public/` - Static assets
-- `components/` - Reusable UI components
+## Scripts
 
-## Tech Stack
+| Command | What it does |
+|---|---|
+| `npm run dev` | Dev server on port 8080 |
+| `npm run build` | Production build into `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | ESLint |
+| `npm test` | Unit tests |
 
-- **Frontend**: React 18, TypeScript
-- **Styling**: Tailwind CSS, shadcn/ui
-- **3D Graphics**: Three.js, React Three Fiber
-- **Build Tool**: Vite
-- **Testing**: Vitest, Testing Library
+## Project layout
+
+| Path | Contents |
+|---|---|
+| `src/pages/` | `Index` (home), `Docs`, `Roadmap` |
+| `src/components/three/` | The 3D hero: canvas, floating and interactive parts, the parts field |
+| `src/components/` | Navbar, footer, code blocks, marquee, stat counters |
+| `src/assets/` | Logo and images |
+
+## License
+
+© Aryan Jayanth. All rights reserved.
